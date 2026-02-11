@@ -1,0 +1,2 @@
+- https://github.com/yt-dlp/yt-dlp?tab=readme-ov-file
+- https://powersnail.com/2023/youtube-music-album-download/
